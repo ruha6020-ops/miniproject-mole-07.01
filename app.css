@@ -1,0 +1,32 @@
+.grid {
+    width: 456px;
+    height: 456px;
+    display: flex; 
+    flex-wrap: wrap;
+}
+
+
+.square {
+    width: 150px;
+    height: 150px;
+    border: solid black 1px;
+}
+
+
+.mole {
+    background-image: url("./닥트리오.png");
+    background-size: cover;
+    /* cover 내가 맞춘크기에 비율을 맞춰줌 나타낼 수 있을만큼 최대한 나타내줌  */
+}
+.mole2 {
+    background-image: url("./대굴레오.png");
+    background-size: cover;
+}
+.mole3 {
+    background-image: url("./데덴네.png");
+    background-size: cover;
+}
+.mole4 {
+    background-image: url("./두리쥐.png");
+    background-size: cover;
+}
